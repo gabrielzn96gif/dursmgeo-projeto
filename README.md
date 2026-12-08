@@ -1,3 +1,9 @@
+
+
+
+
+criação e desenvolvimento da janela 2 
+urbanização e conceito de desigualdade / segregação socioespacial
 # Mapa de Natal
 
 Página do Observatório da Desigualdade Socioespacial de Natal. A tela abre com a cidade inteira enquadrada e sem bairro selecionado. O painel de Ponta Negra é a referência visual para os demais perfis.
