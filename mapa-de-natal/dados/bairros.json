@@ -1,0 +1,1487 @@
+{
+  "nota": "A base de junho de 2026 inclui Parque das Colinas e antecede a criação de Morro Branco. Os desafios são prioridades interpretativas para discussão, derivados das fontes indicadas.",
+  "bairros": [
+    {
+      "id": "Alecrim",
+      "nome": "Alecrim",
+      "selecionavel": true,
+      "zona": "Zona Leste",
+      "sobre": "O Alecrim é polo de feiras e mercados. A Feira de Serviços e o Mercado do Alecrim fazem parte dessa rede de comércio.",
+      "perfilSocioespacial": "A SEMURB estimou 32.711 moradores em 2022, a maior população estimada entre os bairros da Zona Leste naquele levantamento.",
+      "caracteristicas": [
+        "Feiras livres",
+        "Mercados públicos",
+        "Comércio popular"
+      ],
+      "desafios": [
+        "Dar espaço à circulação de pedestres",
+        "Apoiar o comércio dos feirantes",
+        "Conciliar carga, ônibus e compras"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 23",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=27",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "SEMSUR, mercados públicos",
+          "url": "https://natal.rn.gov.br/semsur/mercados-publicos",
+          "referencia": "Consulta em dezembro de 2026"
+        },
+        {
+          "titulo": "Azevedo e Queiroz (UFRN), As feiras livres e suas (contra)racionalidades",
+          "url": "https://www.ub.edu/geocrit/b3w-1009.htm",
+          "referencia": "2013"
+        }
+      ]
+    },
+    {
+      "id": "Areia_Preta",
+      "nome": "Areia Preta",
+      "selecionavel": true,
+      "zona": "Zona Leste",
+      "sobre": "Areia Preta fica na faixa litorânea da Zona Leste. Sua praia foi reconhecida como balneário público no início do século XX.",
+      "perfilSocioespacial": "Com cerca de 32 hectares, é o menor bairro em área na tabela municipal de 2023. A população estimada em 2022 foi de 2.355.",
+      "caracteristicas": [
+        "Praia",
+        "Falésias",
+        "Orla urbana",
+        "Território compacto"
+      ],
+      "desafios": [
+        "Manter acessos públicos à praia",
+        "Proteger falésias no ordenamento da orla",
+        "Melhorar percursos entre praia e ruas"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 21",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=25",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        }
+      ]
+    },
+    {
+      "id": "Barro_Vermelho",
+      "nome": "Barro Vermelho",
+      "selecionavel": true,
+      "zona": "Zona Leste",
+      "sobre": "O Barro Vermelho foi desmembrado de Lagoa Seca na década de 1990. Seu nome aparece em registros muito anteriores à divisão.",
+      "perfilSocioespacial": "O Anuário registrou 310 unidades com Habite-se entre 2017 e 2021 em um bairro com cerca de 95 hectares.",
+      "caracteristicas": [
+        "Zona Leste",
+        "Desmembramento de Lagoa Seca",
+        "Transformação imobiliária"
+      ],
+      "desafios": [
+        "Acompanhar o adensamento",
+        "Preservar a memória do bairro",
+        "Melhorar a circulação local a pé"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 24",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=28",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, gráfico 26",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=152",
+          "referencia": "2017–2021"
+        }
+      ]
+    },
+    {
+      "id": "Bom_Pastor",
+      "nome": "Bom Pastor",
+      "selecionavel": true,
+      "zona": "Zona Oeste",
+      "sobre": "Bom Pastor fica entre bairros como Quintas e Felipe Camarão. O cemitério municipal é um equipamento de referência local.",
+      "perfilSocioespacial": "A SEMURB estimou 15.851 moradores em 2022. Drenagem e pavimentação alcançavam 80% no levantamento de 2023.",
+      "caracteristicas": [
+        "Cemitério municipal",
+        "Zona Oeste",
+        "Conexões locais"
+      ],
+      "desafios": [
+        "Cobrir trechos sem drenagem e pavimento",
+        "Melhorar acessos ao cemitério",
+        "Qualificar percursos entre bairros"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 30",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=34",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "SEMSUR, Cemitérios públicos",
+          "url": "https://www.prefeitura.natal.br/semsur/cemiterios",
+          "referencia": "Consulta em dezembro de 2026"
+        }
+      ]
+    },
+    {
+      "id": "Candelaria",
+      "nome": "Candelária",
+      "selecionavel": true,
+      "zona": "Zona Sul",
+      "sobre": "Candelária abriga um dos acessos ao Parque da Cidade. Parte de seu antigo território deu origem ao Parque das Colinas, em 2026.",
+      "perfilSocioespacial": "Em 2023, antes do desmembramento, a drenagem registrada era de 20%. O contorno do SVG diverge da base do IBGE.",
+      "caracteristicas": [
+        "Parque da Cidade",
+        "Zona Sul",
+        "Divisa alterada em 2026"
+      ],
+      "desafios": [
+        "Atualizar o diagnóstico de drenagem",
+        "Proteger o entorno do parque",
+        "Separar dados dos dois bairros"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 10",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=14",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "Prefeitura do Natal, Parque da Cidade: acessos",
+          "url": "https://parquedacidade.natal.rn.gov.br/",
+          "referencia": "Consulta em dezembro de 2026"
+        },
+        {
+          "titulo": "Diário Oficial do Município, Lei 8.044/2026, art. 1–2 e anexo I",
+          "url": "https://www2.natal.rn.gov.br/_anexos/publicacao/dom/dom_20260129_extra_14468df3629fc2604915d88c0f85c332.pdf#page=6",
+          "referencia": "29/01/2026"
+        }
+      ]
+    },
+    {
+      "id": "Capim_Macio",
+      "nome": "Capim Macio",
+      "selecionavel": true,
+      "zona": "Zona Sul",
+      "sobre": "A formação de Capim Macio acompanhou a implantação do conjunto Mirassol e a expansão urbana em torno do campus universitário.",
+      "perfilSocioespacial": "O Anuário contou 674 unidades com Habite-se entre 2017 e 2021. Em 2023, o indicador de pavimentação era de 80%.",
+      "caracteristicas": [
+        "Conjunto Mirassol",
+        "Entorno universitário",
+        "Zona Sul"
+      ],
+      "desafios": [
+        "Qualificar as travessias nos eixos de ligação",
+        "Acompanhar a ocupação imobiliária",
+        "Completar trechos sem pavimentação"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 11",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=15",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, gráfico 26",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=152",
+          "referencia": "2017–2021"
+        }
+      ]
+    },
+    {
+      "id": "Cidade_Alta",
+      "nome": "Cidade Alta",
+      "selecionavel": true,
+      "zona": "Zona Leste",
+      "sobre": "A Praça André de Albuquerque marca o núcleo inicial da cidade. Cidade Alta e Ribeira integram o conjunto tombado pelo Iphan.",
+      "perfilSocioespacial": "A estimativa municipal foi de 7.225 moradores em 2022. O uso residencial faz parte do debate sobre a reocupação do centro histórico.",
+      "caracteristicas": [
+        "Núcleo histórico",
+        "Praça André de Albuquerque",
+        "Patrimônio tombado"
+      ],
+      "desafios": [
+        "Reocupar imóveis subutilizados",
+        "Conservar o conjunto histórico",
+        "Manter comércio e moradia no centro"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 19",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=23",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "IPHAN, patrimônio material do Rio Grande do Norte",
+          "url": "https://www.gov.br/iphan/pt-br/superintendencias/rio-grande-do-norte/patrimonio-material",
+          "referencia": "Tombamento de 2010"
+        },
+        {
+          "titulo": "SEMURB, Publicações: Rehabitar",
+          "url": "https://natal.rn.gov.br/semurb/publicacoes",
+          "referencia": "Programa iniciado em 2001"
+        }
+      ]
+    },
+    {
+      "id": "Cidade_da_Esperanca",
+      "nome": "Cidade da Esperança",
+      "selecionavel": true,
+      "zona": "Zona Oeste",
+      "sobre": "A Cidade da Esperança nasceu de um conjunto habitacional implantado em etapas a partir da década de 1960.",
+      "perfilSocioespacial": "Com cerca de 183 hectares, o bairro tinha densidade estimada de 121 hab./ha em 2022. A pavimentação registrada em 2023 era de 100%.",
+      "caracteristicas": [
+        "Conjunto habitacional",
+        "Memória urbana",
+        "Alta densidade"
+      ],
+      "desafios": [
+        "Manter a infraestrutura do conjunto",
+        "Aprimorar os acessos aos serviços",
+        "Completar a drenagem local"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 33",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=37",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        }
+      ]
+    },
+    {
+      "id": "Cidade_Nova",
+      "nome": "Cidade Nova",
+      "selecionavel": true,
+      "zona": "Zona Oeste",
+      "sobre": "A ocupação de Cidade Nova avançou no entorno da Cidade da Esperança. O bairro tem um dos acessos ao Parque da Cidade.",
+      "perfilSocioespacial": "A SEMURB estimou 15.353 moradores em 2022. O parque acrescenta uma área de contato com a paisagem de dunas urbanas.",
+      "caracteristicas": [
+        "Parque da Cidade",
+        "Dunas urbanas",
+        "Zona Oeste"
+      ],
+      "desafios": [
+        "Qualificar os trajetos até o parque",
+        "Proteger a vegetação de dunas",
+        "Completar a cobertura de infraestrutura"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 34",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=38",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "Prefeitura do Natal, Parque da Cidade: acessos",
+          "url": "https://parquedacidade.natal.rn.gov.br/",
+          "referencia": "Consulta em dezembro de 2026"
+        }
+      ]
+    },
+    {
+      "id": "Dix_Sept_Rosado",
+      "nome": "Dix-Sept Rosado",
+      "selecionavel": true,
+      "zona": "Zona Oeste",
+      "sobre": "Antigo Carrasco, o bairro carrega a história de comerciantes que já reivindicavam uma feira livre na década de 1940.",
+      "perfilSocioespacial": "A SEMURB estimou 154 hab./ha em 2022. Em 2023, a drenagem estava em 85%, abaixo da pavimentação, de 90%.",
+      "caracteristicas": [
+        "Antigo Carrasco",
+        "Memória comercial",
+        "Alta densidade"
+      ],
+      "desafios": [
+        "Completar a drenagem das vias",
+        "Qualificar o acesso ao comércio de rua",
+        "Manter áreas de convivência"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 29",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=33",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        }
+      ]
+    },
+    {
+      "id": "Felipe_Camarao",
+      "nome": "Felipe Camarão",
+      "selecionavel": true,
+      "zona": "Zona Oeste",
+      "sobre": "Felipe Camarão cresceu onde havia granjas e grandes propriedades. Divide com Guarapes áreas de dunas protegidas pela ZPA 4.",
+      "perfilSocioespacial": "O maior bairro em população estimada da Zona Oeste no Anuário tinha 51.729 moradores em 2022.",
+      "caracteristicas": [
+        "ZPA 4",
+        "Zona Oeste",
+        "Expansão por loteamentos"
+      ],
+      "desafios": [
+        "Proteger os cordões dunares",
+        "Distribuir serviços em um bairro populoso",
+        "Completar a infraestrutura viária"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 32",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=36",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB, Zoneamento Ambiental: ZPA 4",
+          "url": "https://portal.natal.rn.gov.br/media/sempla/Zoneamento_Ambiental.pdf#page=53",
+          "referencia": "Lei municipal 4.912/1997"
+        }
+      ]
+    },
+    {
+      "id": "Guarapes",
+      "nome": "Guarapes",
+      "selecionavel": true,
+      "zona": "Zona Oeste",
+      "sobre": "Guarapes guarda a memória do antigo comércio associado a Fabrício Pedroza e inclui dunas protegidas pela ZPA 4.",
+      "perfilSocioespacial": "O bairro teve 3.470 unidades com Habite-se de 2017 a 2021. Em 2023, drenagem e pavimentação registravam 68%.",
+      "caracteristicas": [
+        "ZPA 4",
+        "Memória comercial",
+        "Produção habitacional"
+      ],
+      "desafios": [
+        "Acompanhar a infraestrutura dos novos conjuntos",
+        "Proteger as dunas",
+        "Preservar a memória do antigo núcleo"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 35",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=39",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB, Zoneamento Ambiental: ZPA 4",
+          "url": "https://portal.natal.rn.gov.br/media/sempla/Zoneamento_Ambiental.pdf#page=53",
+          "referencia": "Lei municipal 4.912/1997"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, gráfico 26",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=152",
+          "referencia": "2017–2021"
+        }
+      ]
+    },
+    {
+      "id": "Igapo",
+      "nome": "Igapó",
+      "selecionavel": true,
+      "zona": "Zona Norte",
+      "sobre": "Antiga Aldeia Velha, é um território ligado à história potiguara. O bairro fica junto à cabeceira norte da ponte de Igapó.",
+      "perfilSocioespacial": "A densidade foi estimada em 128 hab./ha para 2022. A cobertura de drenagem e pavimentação registrada em 2023 foi de 80%.",
+      "caracteristicas": [
+        "História potiguara",
+        "Ponte de Igapó",
+        "Margem do Potengi"
+      ],
+      "desafios": [
+        "Melhorar os percursos até a ponte",
+        "Preservar a memória potiguara",
+        "Cobrir trechos ainda sem drenagem"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 6",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=10",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB, Instrumentos do Ordenamento Urbano: mapa de Igapó",
+          "url": "https://www.natal.rn.gov.br/media/semurb/publicacoes/Instrumento2009.pdf#page=167",
+          "referencia": "2009"
+        }
+      ]
+    },
+    {
+      "id": "Lagoa_Azul",
+      "nome": "Lagoa Azul",
+      "selecionavel": true,
+      "zona": "Zona Norte",
+      "sobre": "Lagoa Azul cresceu na parte norte de Natal, perto de lagoas que deram nome ao bairro. O Gramoré integra sua história de ocupação.",
+      "perfilSocioespacial": "Com mais de mil hectares na base do Anuário, o bairro registrava 23% de drenagem e 26% de pavimentação no levantamento de 2023.",
+      "caracteristicas": [
+        "Gramoré",
+        "Lagoas",
+        "Zona Norte",
+        "Área extensa"
+      ],
+      "desafios": [
+        "Ampliar a drenagem das vias",
+        "Priorizar os trechos sem pavimentação",
+        "Proteger o entorno das lagoas"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 1",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=5",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "CONHABINS Natal, relatório da comissão sobre a ZPA 9",
+          "url": "https://www2.natal.rn.gov.br/seharpe/paginas/File/conhabins/zpa9/analisecomissao/ZPA-9_RELATORIO_COMISSAO.pdf#page=21",
+          "referencia": "Consulta em dezembro de 2026"
+        }
+      ]
+    },
+    {
+      "id": "Lagoa_Nova",
+      "nome": "Lagoa Nova",
+      "selecionavel": true,
+      "zona": "Zona Sul",
+      "sobre": "A expansão de Natal em meados do século XX incorporou Lagoa Nova à malha urbana. A Arena das Dunas marca o bairro.",
+      "perfilSocioespacial": "O Anuário registrou 1.484 unidades com Habite-se entre 2017 e 2021, um dos maiores totais da cidade no período.",
+      "caracteristicas": [
+        "Arena das Dunas",
+        "Usos urbanos diversos",
+        "Expansão imobiliária"
+      ],
+      "desafios": [
+        "Planejar a mobilidade em dias de eventos",
+        "Acompanhar o adensamento construtivo",
+        "Completar a cobertura de drenagem"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 8",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=12",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, gráfico 26",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=152",
+          "referencia": "2017–2021"
+        },
+        {
+          "titulo": "Diário Oficial do Município: endereço da Arena das Dunas",
+          "url": "https://www2.natal.rn.gov.br/_anexos/publicacao/dom/dom_20241224_820b17150ae20ba02db6e776d8a9fb5e.pdf#page=14",
+          "referencia": "24/12/2024"
+        }
+      ]
+    },
+    {
+      "id": "Lagoa_Seca",
+      "nome": "Lagoa Seca",
+      "selecionavel": true,
+      "zona": "Zona Leste",
+      "sobre": "O nome vem da lagoa que ficava perto do atual cruzamento da Alexandrino de Alencar com a Prudente de Morais.",
+      "perfilSocioespacial": "A estimativa municipal de 2022 foi de 115 hab./ha. O Anuário registrou 443 unidades com Habite-se de 2017 a 2021.",
+      "caracteristicas": [
+        "Zona Leste",
+        "Memória da lagoa",
+        "Adensamento"
+      ],
+      "desafios": [
+        "Qualificar travessias entre as avenidas",
+        "Acompanhar o impacto de novas obras",
+        "Manter a drenagem das ruas urbanizadas"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 26",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=30",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, gráfico 26",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=152",
+          "referencia": "2017–2021"
+        }
+      ]
+    },
+    {
+      "id": "Mae_Luiza",
+      "nome": "Mãe Luíza",
+      "selecionavel": true,
+      "zona": "Zona Leste",
+      "sobre": "Mãe Luíza se formou sobre dunas e abriga o farol que é referência na paisagem costeira de Natal.",
+      "perfilSocioespacial": "O Anuário estimou 189 hab./ha em 2022. A ocupação do morro torna essenciais as rotas de acesso e o manejo das águas.",
+      "caracteristicas": [
+        "Farol",
+        "Dunas",
+        "Alta densidade",
+        "Orla leste"
+      ],
+      "desafios": [
+        "Manter encostas e drenagem em segurança",
+        "Melhorar os percursos em desnível",
+        "Preservar a permanência dos moradores"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 22",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=26",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB, Publicações: Plano Municipal de Redução de Riscos",
+          "url": "https://natal.rn.gov.br/semurb/publicacoes",
+          "referencia": "Consulta em dezembro de 2026"
+        }
+      ]
+    },
+    {
+      "id": "Neopolis",
+      "nome": "Neópolis",
+      "selecionavel": true,
+      "zona": "Zona Sul",
+      "sobre": "O conjunto Neópolis surgiu na década de 1970. O bairro também reúne os conjuntos Pirangi, Jiqui e Monte Belo.",
+      "perfilSocioespacial": "A estimativa municipal se aproximava de 23 mil moradores em 2022. Drenagem e pavimentação atingiam 86% no levantamento de 2023.",
+      "caracteristicas": [
+        "Pirangi",
+        "Jiqui",
+        "Monte Belo",
+        "Conjuntos habitacionais"
+      ],
+      "desafios": [
+        "Ligar os conjuntos por rotas caminháveis",
+        "Qualificar praças de uso cotidiano",
+        "Completar a infraestrutura das vias"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 13",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=17",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "SEMSUR, Praças de Natal: bairro Neópolis",
+          "url": "https://www2.natal.rn.gov.br/semsur/paginas/File/PracasNatal_SEMSUR.pdf#page=7",
+          "referencia": "Consulta em dezembro de 2026"
+        }
+      ]
+    },
+    {
+      "id": "Nordeste",
+      "nome": "Nordeste",
+      "selecionavel": true,
+      "zona": "Zona Oeste",
+      "sobre": "O bairro Nordeste cresceu a partir do loteamento de uma antiga propriedade na região próxima ao Potengi.",
+      "perfilSocioespacial": "A estimativa de 2022 foi de 11.686 moradores. Os indicadores municipais de drenagem e pavimentação eram de 98% em 2023.",
+      "caracteristicas": [
+        "Zona Oeste",
+        "Origem em loteamento",
+        "Entorno do Potengi"
+      ],
+      "desafios": [
+        "Manter a infraestrutura das vias",
+        "Cuidar das margens do estuário",
+        "Melhorar o acesso aos serviços locais"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 28",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=32",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        }
+      ]
+    },
+    {
+      "id": "Nossa_Senhora_da_Apresentacao",
+      "nome": "Nossa Senhora da Apresentação",
+      "selecionavel": true,
+      "zona": "Zona Norte",
+      "sobre": "A ocupação avançou com conjuntos como Parque dos Coqueiros. Vale Dourado também integra esse bairro da Zona Norte.",
+      "perfilSocioespacial": "Maior população estimada entre os bairros no Anuário de 2023: 69.375 moradores em 2022. A drenagem registrada foi de 60%.",
+      "caracteristicas": [
+        "Parque dos Coqueiros",
+        "Vale Dourado",
+        "Área extensa"
+      ],
+      "desafios": [
+        "Distribuir serviços pelo território",
+        "Ampliar drenagem e pavimentação",
+        "Melhorar a conexão entre os conjuntos"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 4",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=8",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "Prefeitura do Natal, Guia de Serviços: USF Vale Dourado",
+          "url": "https://guiadeservicos.natal.rn.gov.br/arquivos/Guia_de_Servicos-Portfolio.pdf#page=245",
+          "referencia": "2023"
+        }
+      ]
+    },
+    {
+      "id": "Nossa_Senhora_de_Nazare",
+      "nome": "Nossa Senhora de Nazaré",
+      "selecionavel": true,
+      "zona": "Zona Oeste",
+      "sobre": "A formação de Nossa Senhora de Nazaré, na década de 1950, está ligada à mobilização dos moradores e ao Círculo Operário.",
+      "perfilSocioespacial": "A SEMURB estimou 110 hab./ha em 2022. O Anuário registrou 383 unidades com Habite-se no período de 2017 a 2021.",
+      "caracteristicas": [
+        "Círculo Operário",
+        "Memória comunitária",
+        "Zona Oeste"
+      ],
+      "desafios": [
+        "Cuidar dos espaços de uso comunitário",
+        "Acompanhar novas construções",
+        "Completar a cobertura de drenagem"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 31",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=35",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, gráfico 26",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=152",
+          "referencia": "2017–2021"
+        }
+      ]
+    },
+    {
+      "id": "Nova_Descoberta",
+      "nome": "Nova Descoberta",
+      "selecionavel": true,
+      "zona": "Zona Sul",
+      "sobre": "O bairro se consolidou junto ao Parque das Dunas. A Lei 8.197/2026 desmembrou sua porção norte para criar Morro Branco.",
+      "perfilSocioespacial": "O SVG antecede esse desmembramento. Os indicadores do Anuário antecedem o desmembramento e não descrevem o perímetro atual.",
+      "caracteristicas": [
+        "Parque das Dunas",
+        "Malha histórica",
+        "Divisa alterada em 2026"
+      ],
+      "desafios": [
+        "Atualizar os limites na cartografia",
+        "Recalcular indicadores no novo perímetro",
+        "Preservar a borda do parque"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 9",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=13",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "Câmara Municipal de Natal, Lei 8.197/2026, art. 1–3",
+          "url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9378/lei_no_8.197_2026.pdf",
+          "referencia": "02/09/2026"
+        }
+      ]
+    },
+    {
+      "id": "Pajucara",
+      "nome": "Pajuçara",
+      "selecionavel": true,
+      "zona": "Zona Norte",
+      "sobre": "A expansão de Pajuçara ganhou ritmo na década de 1990 com a construção de conjuntos habitacionais.",
+      "perfilSocioespacial": "A SEMURB estimou 50.467 moradores em 2022. No levantamento de 2023, a pavimentação chegava a 56% e a drenagem a 46%.",
+      "caracteristicas": [
+        "Conjuntos habitacionais",
+        "Zona Norte"
+      ],
+      "desafios": [
+        "Melhorar a drenagem entre os conjuntos",
+        "Pavimentar conexões locais",
+        "Aproximar serviços de áreas residenciais"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 2",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=6",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        }
+      ]
+    },
+    {
+      "id": "Parque_das_Colinas",
+      "nome": "Parque das Colinas",
+      "selecionavel": true,
+      "zona": "Zona Sul",
+      "sobre": "Criado em janeiro de 2026, o bairro foi separado de Candelária. A lei delimita a área entre a marginal da BR-101 e a Av. Omar O’Grady.",
+      "perfilSocioespacial": "O Anuário de 2023 é anterior à criação do bairro. Não há, nas fontes consultadas, indicadores socioespaciais próprios para o novo perímetro.",
+      "caracteristicas": [
+        "Bairro criado em 2026",
+        "Zona Sul",
+        "Marginal da BR-101"
+      ],
+      "desafios": [
+        "Produzir indicadores no novo perímetro",
+        "Atualizar a identificação dos logradouros",
+        "Consolidar a cartografia oficial"
+      ],
+      "fontes": [
+        {
+          "titulo": "Diário Oficial do Município, Lei 8.044/2026, art. 1–2 e anexo I",
+          "url": "https://www2.natal.rn.gov.br/_anexos/publicacao/dom/dom_20260129_extra_14468df3629fc2604915d88c0f85c332.pdf#page=6",
+          "referencia": "29/01/2026"
+        }
+      ]
+    },
+    {
+      "id": "Parque_das_Dunas",
+      "nome": "Parque das Dunas",
+      "selecionavel": false,
+      "tipo": "Área protegida",
+      "fontes": [
+        {
+          "titulo": "SEMURB, ZPAs regulamentadas: Parque das Dunas",
+          "url": "https://natal.rn.gov.br/semurb/zpas-regulamentadas",
+          "referencia": "Consulta em dezembro de 2026"
+        }
+      ]
+    },
+    {
+      "id": "Petropolis",
+      "nome": "Petrópolis",
+      "selecionavel": true,
+      "zona": "Zona Leste",
+      "sobre": "Petrópolis surgiu do traçado da antiga Cidade Nova. O alinhamento de avenidas largas foi planejado no início do século XX.",
+      "perfilSocioespacial": "Em cerca de 78 hectares, o Anuário estimou 6.681 moradores em 2022 e registrou 384 unidades com Habite-se entre 2017 e 2021.",
+      "caracteristicas": [
+        "Traçado planejado",
+        "Avenidas largas",
+        "Zona Leste"
+      ],
+      "desafios": [
+        "Conciliar novas obras e paisagem urbana",
+        "Melhorar travessias nas avenidas",
+        "Preservar a memória do traçado"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 20",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=24",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, gráfico 26",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=152",
+          "referencia": "2017–2021"
+        }
+      ]
+    },
+    {
+      "id": "Pitimbu",
+      "nome": "Pitimbu",
+      "selecionavel": true,
+      "zona": "Zona Sul",
+      "sobre": "Pitimbu inclui o conjunto Cidade Satélite e tem seu território associado ao rio que dá nome ao bairro.",
+      "perfilSocioespacial": "Em 2023, o Anuário apontou 100% de pavimentação e 95% de drenagem. O acesso ao transporte entrou no planejamento do terminal local.",
+      "caracteristicas": [
+        "Cidade Satélite",
+        "Rio Pitimbu",
+        "Transporte coletivo"
+      ],
+      "desafios": [
+        "Proteger o rio e as áreas de recarga",
+        "Integrar o bairro ao transporte coletivo",
+        "Completar a drenagem local"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 12",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=16",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "Prefeitura do Natal, licitação do Terminal Cidade Satélite",
+          "url": "https://natal.rn.gov.br/news/post2/46191",
+          "referencia": "Consulta em dezembro de 2026"
+        }
+      ]
+    },
+    {
+      "id": "Planalto",
+      "nome": "Planalto",
+      "selecionavel": true,
+      "zona": "Zona Oeste",
+      "sobre": "Antes ocupado por pequenas granjas, o Planalto se expandiu por loteamentos na porção sudoeste de Natal.",
+      "perfilSocioespacial": "Em 2023, a SEINFRA registrou 14% de drenagem e 15% de pavimentação, entre os menores percentuais da tabela do Anuário.",
+      "caracteristicas": [
+        "Loteamentos",
+        "Zona Oeste",
+        "Expansão urbana"
+      ],
+      "desafios": [
+        "Priorizar a drenagem das vias",
+        "Pavimentar rotas que conectam os loteamentos",
+        "Aproximar os novos trechos dos serviços"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 36",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=40",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        }
+      ]
+    },
+    {
+      "id": "Ponta_Negra",
+      "nome": "Ponta Negra",
+      "selecionavel": true,
+      "zona": "Zona Sul",
+      "sobre": "Conhecido pela praia e pelo Morro do Careca, reúne áreas residenciais, comércio e turismo.",
+      "perfilSocioespacial": "A valorização da orla convive com comunidades tradicionais, como a Vila de Ponta Negra.",
+      "caracteristicas": [
+        "Atividade turística",
+        "Verticalização",
+        "Ocupação residencial",
+        "Comércio e serviços"
+      ],
+      "desafios": [
+        "Pressão do mercado imobiliário",
+        "Acesso desigual à infraestrutura",
+        "Preservação das comunidades tradicionais"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 14",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=18",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "UFRN, Turismo e mercado imobiliário na Vila de Ponta Negra",
+          "url": "https://sigaa.ufrn.br/sigaa/public/programa/noticias_desc.jsf?id=4295&lc=es_ES&noticia=172962669",
+          "referencia": "Consulta em dezembro de 2026"
+        }
+      ]
+    },
+    {
+      "id": "Potengi",
+      "nome": "Potengi",
+      "selecionavel": true,
+      "zona": "Zona Norte",
+      "sobre": "O bairro reúne conjuntos da expansão habitacional da Zona Norte, entre eles o Panatis, onde fica a Secretaria Municipal de Esporte e Lazer.",
+      "perfilSocioespacial": "A estimativa municipal foi de 56.598 moradores em 2022. Em 2023, a drenagem cobria 63% no indicador da SEINFRA.",
+      "caracteristicas": [
+        "Conjunto Panatis",
+        "Equipamento esportivo",
+        "Zona Norte"
+      ],
+      "desafios": [
+        "Ampliar o alcance da drenagem",
+        "Melhorar percursos entre os conjuntos",
+        "Facilitar o acesso ao esporte"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 3",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=7",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "Prefeitura do Natal, Guia de Serviços: Secretaria de Esporte e Lazer",
+          "url": "https://guiadeservicos.natal.rn.gov.br/arquivos/Guia_de_Servicos-Portfolio.pdf#page=115",
+          "referencia": "2023"
+        }
+      ]
+    },
+    {
+      "id": "Praia_do_Meio",
+      "nome": "Praia do Meio",
+      "selecionavel": true,
+      "zona": "Zona Leste",
+      "sobre": "Antiga Praia do Morcego, a Praia do Meio passou de área de pesca a lugar de veraneio no começo do século XX.",
+      "perfilSocioespacial": "O território é compacto: o Anuário registrou cerca de 49 hectares e estimou 4.452 moradores em 2022.",
+      "caracteristicas": [
+        "Orla urbana",
+        "História pesqueira",
+        "Lazer"
+      ],
+      "desafios": [
+        "Garantir acesso público à orla",
+        "Qualificar a circulação de pedestres",
+        "Conciliar lazer, moradia e comércio"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 18",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=22",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        }
+      ]
+    },
+    {
+      "id": "Quintas",
+      "nome": "Quintas",
+      "selecionavel": true,
+      "zona": "Zona Oeste",
+      "sobre": "Quintas fica na transição entre o Alecrim e os bairros da Zona Oeste, em território marcado pela proximidade com o Potengi.",
+      "perfilSocioespacial": "A SEMURB estimou 29.412 moradores em 2022. Em 2023, registrou 90% de drenagem e 95% de pavimentação.",
+      "caracteristicas": [
+        "Zona Oeste",
+        "Entorno do Potengi",
+        "Alta densidade"
+      ],
+      "desafios": [
+        "Completar drenagem perto das áreas baixas",
+        "Qualificar conexões com o Alecrim",
+        "Manter espaços públicos em área densa"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 27",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=31",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        }
+      ]
+    },
+    {
+      "id": "Redinha",
+      "nome": "Redinha",
+      "selecionavel": true,
+      "zona": "Zona Norte",
+      "sobre": "Na margem norte da foz do Potengi, a Redinha reúne praia, mercado público e a tradição gastronômica da ginga com tapioca.",
+      "perfilSocioespacial": "A orla é espaço de lazer, trabalho e comércio. Em 2023, os indicadores municipais de drenagem e pavimentação eram ambos de 71%.",
+      "caracteristicas": [
+        "Orla",
+        "Mercado público",
+        "Cultura alimentar",
+        "Estuário"
+      ],
+      "desafios": [
+        "Compatibilizar lazer e trabalho na orla",
+        "Manter o acesso público à praia",
+        "Qualificar a drenagem das vias"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 5",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=9",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "SEMSUR, mercados públicos",
+          "url": "https://natal.rn.gov.br/semsur/mercados-publicos",
+          "referencia": "Consulta em dezembro de 2026"
+        }
+      ]
+    },
+    {
+      "id": "Ribeira",
+      "nome": "Ribeira",
+      "selecionavel": true,
+      "zona": "Zona Leste",
+      "sobre": "Na parte baixa do núcleo histórico de Natal, a Ribeira cresceu ligada ao porto e ao comércio. Abriga o Teatro Alberto Maranhão.",
+      "perfilSocioespacial": "O bairro integra o conjunto tombado pelo Iphan. O Anuário estimou 1.350 moradores em 2022, em cerca de 94 hectares.",
+      "caracteristicas": [
+        "Centro histórico",
+        "Porto",
+        "Teatro",
+        "Patrimônio tombado"
+      ],
+      "desafios": [
+        "Reocupar imóveis com uso habitacional",
+        "Conservar edifícios históricos",
+        "Conciliar circulação portuária e vida local"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 17",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=21",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "IPHAN, patrimônio material do Rio Grande do Norte",
+          "url": "https://www.gov.br/iphan/pt-br/superintendencias/rio-grande-do-norte/patrimonio-material",
+          "referencia": "Tombamento de 2010"
+        }
+      ]
+    },
+    {
+      "id": "Rocas",
+      "nome": "Rocas",
+      "selecionavel": true,
+      "zona": "Zona Leste",
+      "sobre": "A ocupação das Rocas tem raízes na pesca. Hoje o mercado público é uma referência de comércio no bairro.",
+      "perfilSocioespacial": "A SEMURB estimou 170 hab./ha para 2022, uma das maiores densidades entre os bairros analisados no Anuário.",
+      "caracteristicas": [
+        "Mercado público",
+        "Memória pesqueira",
+        "Alta densidade"
+      ],
+      "desafios": [
+        "Conservar o mercado e seu entorno",
+        "Qualificar os percursos a pé",
+        "Manter espaços de convivência"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 16",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=20",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "SEMSUR, mercados públicos",
+          "url": "https://natal.rn.gov.br/semsur/mercados-publicos",
+          "referencia": "Consulta em dezembro de 2026"
+        }
+      ]
+    },
+    {
+      "id": "Salinas",
+      "nome": "Salinas",
+      "selecionavel": true,
+      "zona": "Zona Norte",
+      "sobre": "À margem do Potengi, Salinas inclui áreas de estuário e manguezal. Seu nome remete à atividade salineira da região.",
+      "perfilSocioespacial": "Na base do Anuário, a população estimada em 2022 era de 1.152 pessoas em 1.031 hectares, com grande presença de áreas ambientais.",
+      "caracteristicas": [
+        "Manguezal",
+        "Estuário",
+        "ZPA 8",
+        "Baixa densidade"
+      ],
+      "desafios": [
+        "Proteger o manguezal e a dinâmica das marés",
+        "Melhorar os serviços nas áreas habitadas",
+        "Evitar intervenções que alterem o estuário"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 7",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=11",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB, Conheça melhor seu bairro: Zona Norte, Salinas",
+          "url": "https://planodiretor.natal.rn.gov.br/anexos/estudos/CONHE%C3%87A%20MELHOR%20SEU%20BAIRRO%20-%20ZONA%20NORTE.pdf#page=41",
+          "referencia": "Consulta em dezembro de 2026"
+        }
+      ]
+    },
+    {
+      "id": "Santos_Reis",
+      "nome": "Santos Reis",
+      "selecionavel": true,
+      "zona": "Zona Leste",
+      "sobre": "Santos Reis guarda a tradição da festa de janeiro em homenagem aos padroeiros do bairro, nas proximidades da foz do Potengi.",
+      "perfilSocioespacial": "O Anuário estimou 6.428 moradores em 2022. A história do bairro inclui a abertura de ligações viárias com Rocas e a orla.",
+      "caracteristicas": [
+        "Festa de Santos Reis",
+        "Foz do Potengi",
+        "Patrimônio cultural"
+      ],
+      "desafios": [
+        "Preservar os espaços da festa",
+        "Qualificar acessos a pé à orla",
+        "Manter ligações com Rocas"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 15",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=19",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        }
+      ]
+    },
+    {
+      "id": "Tirol",
+      "nome": "Tirol",
+      "selecionavel": true,
+      "zona": "Zona Leste",
+      "sobre": "O Tirol compartilha com Petrópolis o traçado da antiga Cidade Nova. O Juvenal Lamartine e o Aero Clube marcam sua história.",
+      "perfilSocioespacial": "A SEMURB registrou 796 unidades com Habite-se entre 2017 e 2021. O bairro tinha cerca de 360 hectares no Anuário.",
+      "caracteristicas": [
+        "Traçado planejado",
+        "Juvenal Lamartine",
+        "Memória esportiva"
+      ],
+      "desafios": [
+        "Conciliar novas construções e patrimônio",
+        "Qualificar travessias nos eixos de tráfego",
+        "Preservar espaços de convivência"
+      ],
+      "fontes": [
+        {
+          "titulo": "SEMURB, Bairros de Natal, 2ª ed., ficha 25",
+          "url": "https://natal.rn.gov.br/media/sempla/Bairros_2010.pdf#page=29",
+          "referencia": "2010"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, tabela 01",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=29",
+          "referencia": "2022 (estimativas na delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB/SEINFRA, Anuário Natal 2023, tabela 05",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=69",
+          "referencia": "2023 (delimitação histórica)"
+        },
+        {
+          "titulo": "SEMURB, Anuário Natal 2023, gráfico 26",
+          "url": "https://natal.rn.gov.br/media/semurb/publicacoes/Anuario_2023.pdf#page=152",
+          "referencia": "2017–2021"
+        }
+      ]
+    }
+  ],
+  "foraDaMalha": [
+    {
+      "id": "Morro_Branco",
+      "nome": "Morro Branco",
+      "zona": "Zona Sul",
+      "selecionavel": false,
+      "sobre": "A Lei 8.197/2026 criou Morro Branco na porção norte de Nova Descoberta. Seus limites citam a Av. Alexandrino de Alencar, a Av. Salgado Filho, o Parque das Dunas e a Rua da Saudade.",
+      "motivo": "A revisão do SVG é anterior à lei e não contém um caminho vetorial independente.",
+      "fontes": [
+        {
+          "titulo": "Câmara Municipal de Natal, Lei 8.197/2026, art. 1–3",
+          "url": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9378/lei_no_8.197_2026.pdf",
+          "referencia": "02/09/2026"
+        }
+      ]
+    }
+  ]
+}
