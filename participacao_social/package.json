@@ -1,0 +1,18 @@
+{
+  "name": "participacao-social-natal-em-foco-eae0c194",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Página responsiva de Participação Social do Natal em Foco.",
+  "scripts": {
+    "build:css": "tailwindcss -i src/styles.css -o assets/styles.css --minify",
+    "build": "npm run build:css && node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "5.3.1",
+    "@fontsource-variable/manrope": "5.3.2",
+    "@tailwindcss/cli": "4.3.5",
+    "daisyui": "5.8.3",
+    "tailwindcss": "4.3.5"
+  }
+}
