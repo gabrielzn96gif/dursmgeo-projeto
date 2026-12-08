@@ -1,0 +1,401 @@
+/* reset basico da pagina */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eaedf2;
+    color: #111827;
+    line-height: 1.5;
+  }
+  
+  /* menu do topo */
+  .menu-topo {
+    background-color: #0b1b48;
+    padding: 12px 25px;
+  }
+  
+  .conteudo-menu {
+    max-width: 1150px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .logo {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .links-menu {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  
+  .links-menu a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 12px;
+  }
+  
+  .links-menu a:hover,
+  .links-menu a.ativo {
+    color: #ffffff;
+    font-weight: bold;
+  }
+  
+  /* banner azul principal */
+  .banner {
+    background-color: #183582;
+    color: #ffffff;
+    padding: 50px 25px;
+  }
+  
+  .banner-dentro {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  
+  .banner h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
+  }
+  
+  .banner p {
+    font-size: 15px;
+    color: #dbeafe;
+    max-width: 600px;
+  }
+  
+  /* area principal do site */
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 25px 60px 25px;
+  }
+  
+  .secao {
+    margin-bottom: 45px;
+  }
+  
+  .titulo-secao {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 18px;
+    color: #111827;
+  }
+  
+  .subtitulo-secao {
+    font-size: 14px;
+    color: #374151;
+    margin-top: -10px;
+    margin-bottom: 20px;
+  }
+  
+  .texto-intro {
+    font-size: 14px;
+    color: #1f2937;
+    margin-bottom: 35px;
+    line-height: 1.6;
+  }
+  
+  /* parte dos numeros em destaque */
+  .grade-numeros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px 50px;
+    margin-bottom: 35px;
+    max-width: 650px;
+  }
+  
+  .item-numero {
+    width: 260px;
+  }
+  
+  .numero-grande {
+    display: block;
+    font-size: 24px;
+    font-weight: bold;
+    color: #183582;
+    margin-bottom: 4px;
+  }
+  
+  .descricao-numero {
+    font-size: 13px;
+    font-weight: bold;
+    color: #111827;
+  }
+  
+  /* caixas comparando as zonas */
+  .caixas-zonas {
+    display: flex;
+    gap: 20px;
+    max-width: 650px;
+    margin: 0 auto 40px auto;
+  }
+  
+  .card-zona {
+    flex: 1;
+    padding: 20px;
+    border-radius: 12px;
+  }
+  
+  .card-azul {
+    background-color: #dce6f9;
+  }
+  
+  .card-laranja {
+    background-color: #eaded7;
+  }
+  
+  .card-zona h3 {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #111827;
+  }
+  
+  .card-zona p {
+    font-size: 13px;
+    color: #374151;
+    line-height: 1.5;
+  }
+  
+  /* graficos de barra */
+  .lista-barras {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 40px;
+  }
+  
+  .linha-barra {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .nome-barra {
+    width: 150px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #111827;
+  }
+  
+  .fundo-barra {
+    flex: 1;
+    height: 14px;
+    background-color: #dce1eb;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  .preenchimento-azul {
+    height: 100%;
+    background-color: #1d5de6;
+    border-radius: 10px;
+  }
+  
+  .preenchimento-laranja {
+    height: 100%;
+    background-color: #c87643;
+    border-radius: 10px;
+  }
+  
+  .valor-barra {
+    width: 75px;
+    text-align: right;
+    font-size: 13px;
+    font-weight: bold;
+  }
+  
+  /* cards das pontes */
+  .caixas-obras {
+    display: flex;
+    gap: 20px;
+    max-width: 650px;
+    margin-bottom: 45px;
+  }
+  
+  .card-obra {
+    flex: 1;
+    background-color: #f4f6fa;
+    padding: 18px;
+    border-radius: 12px;
+  }
+  
+  .topo-obra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+  
+  .topo-obra h3 {
+    font-size: 14px;
+  }
+  
+  .tag-amarela {
+    background-color: #fef3c7;
+    color: #92400e;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 3px 8px;
+    border-radius: 10px;
+  }
+  
+  .tag-azul {
+    background-color: #dbeafe;
+    color: #1e40af;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 3px 8px;
+    border-radius: 10px;
+  }
+  
+  .card-obra p {
+    font-size: 13px;
+    color: #374151;
+  }
+  
+  /* linha do tempo e box lateral */
+  .area-inferior {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    margin-bottom: 30px;
+  }
+  
+  .coluna-timeline {
+    flex: 1.5;
+  }
+  
+  .timeline {
+    border-left: 2px solid #93c5fd;
+    padding-left: 20px;
+    margin-left: 6px;
+  }
+  
+  .item-timeline {
+    position: relative;
+    margin-bottom: 22px;
+  }
+  
+  .bolinha {
+    position: absolute;
+    left: -26px;
+    top: 4px;
+    width: 10px;
+    height: 10px;
+    background-color: #1d5de6;
+    border-radius: 50%;
+  }
+  
+  .item-timeline h4 {
+    font-size: 13px;
+    margin-bottom: 4px;
+  }
+  
+  .item-timeline p {
+    font-size: 13px;
+    color: #374151;
+  }
+  
+  .coluna-lateral {
+    flex: 1;
+    margin-top: 35px;
+  }
+  
+  .box-aviso {
+    background-color: #dfe4ee;
+    padding: 20px;
+    border-radius: 12px;
+    font-size: 13px;
+    color: #1f2937;
+    margin-bottom: 12px;
+  }
+  
+  .fontes {
+    font-size: 11px;
+    color: #4b5563;
+  }
+  
+  /* botao de voltar */
+  .btn-voltar {
+    display: inline-block;
+    background-color: #1d5de6;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 9px 18px;
+    border-radius: 20px;
+  }
+  
+  .btn-voltar:hover {
+    background-color: #183582;
+  }
+  
+  /* ====================================
+     PARTE MOBILE (TELAS MENORES)
+     ==================================== */
+  @media (max-width: 768px) {
+    .conteudo-menu {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .links-menu {
+      gap: 8px 12px;
+    }
+  
+    .banner {
+      padding: 35px 18px;
+    }
+  
+    .banner h1 {
+      font-size: 26px;
+    }
+  
+    .container {
+      padding: 30px 18px;
+    }
+  
+    .item-numero {
+      width: 100%;
+    }
+  
+    .caixas-zonas,
+    .caixas-obras,
+    .area-inferior {
+      flex-direction: column;
+    }
+  
+    .nome-barra {
+      width: 115px;
+      font-size: 12px;
+    }
+  
+    .valor-barra {
+      width: 65px;
+      font-size: 12px;
+    }
+  
+    .coluna-lateral {
+      margin-top: 10px;
+    }
+  }

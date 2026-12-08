@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mercado Imobiliário - Natal em Foco</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <header class="menu-topo">
+    <div class="conteudo-menu">
+      <a href="index.html" class="logo">📊 Natal em Foco</a>
+      <ul class="links-menu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="historico.html">Histórico e Desigualdade</a></li>
+        <li><a href="politicas-urbanas.html">Políticas Urbanas</a></li>
+        <li><a href="mercado-imobiliario.html" class="ativo">Mercado Imobiliário</a></li>
+        <li><a href="direito-cidade.html">Direito à Cidade</a></li>
+        <li><a href="mapa.html">Mapa de Natal</a></li>
+        <li><a href="indicadores.html">Indicadores</a></li>
+        <li><a href="propostas.html">Propostas</a></li>
+        <li><a href="participacao.html">Participação Social</a></li>
+        <li><a href="simulador.html">Simulador de Investimentos</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="banner">
+    <div class="banner-dentro">
+      <h1>Mercado Imobiliário</h1>
+      <p>Especulação fundiária, verticalização na Zona Sul e a expansão de loteamentos e condomínios na Zona Norte.</p>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <section class="secao">
+      <h2 class="titulo-secao">Dinâmica imobiliária em números</h2>
+
+      <div class="grade-numeros">
+        <div class="item-numero">
+          <span class="numero-grande">2,4x</span>
+          <span class="descricao-numero">diferença média no valor do m² entre Zona Sul e Zona Norte</span>
+        </div>
+        <div class="item-numero">
+          <span class="numero-grande">70%</span>
+          <span class="descricao-numero">dos bairros de Sul e Leste com renda média acima de 5 salários mínimos</span>
+        </div>
+        <div class="item-numero">
+          <span class="numero-grande">1,2 mi</span>
+          <span class="descricao-numero">habitantes na RM Natal impulsionados pela busca por solo mais barato</span>
+        </div>
+        <div class="item-numero">
+          <span class="numero-grande">17 bairros</span>
+          <span class="descricao-numero">em Norte e Oeste com rendimento médio de até 5 salários mínimos</span>
+        </div>
+      </div>
+
+      <p class="texto-intro">
+        Natal perdeu mais de 5% da sua população entre 2010 e 2022, enquanto municípios vizinhos cresceram. Pesquisadores do Observatório das Metrópoles associam o movimento à oferta de solo mais barato fora da capital: Natal, Parnamirim, Extremoz, Macaíba e São Gonçalo do Amarante concentram juntos cerca de 1,2 milhão de habitantes.
+      </p>
+
+      <div class="caixas-zonas">
+        <div class="card-zona card-azul">
+          <h3>Zona Sul e Orla Leste (Verticalização e Turismo)</h3>
+          <p>Concentram edifícios residenciais de alto padrão, flats turísticos e lançamentos verticalizados em Ponta Negra, Capim Macio e Lagoa Nova, com forte valorização do metro quadrado.</p>
+        </div>
+        <div class="card-zona card-laranja">
+          <h3>Zona Norte (Expansão Horizontal e Condomínios Fechados)</h3>
+          <p>Frente de expansão imobiliária baseada em terrenos amplos, loteamentos populares e condomínios horizontais murados em Pajuçara, Redinha e Nossa Senhora da Apresentação.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao">
+      <h2 class="titulo-secao">Valor médio do metro quadrado por bairro (R$/m²)</h2>
+      <p class="subtitulo-secao">Comparativo entre bairros valorizados das zonas Sul/Leste (azul) e bairros da Zona Norte (terracota):</p>
+
+      <!-- largura calculada em cima de R$ 8.000 como 100% -->
+      <div class="lista-barras">
+        <div class="linha-barra">
+          <span class="nome-barra">Ponta Negra (Sul)</span>
+          <div class="fundo-barra">
+            <div class="preenchimento-azul" style="width: 93.75%;"></div>
+          </div>
+          <span class="valor-barra">R$ 7.500</span>
+        </div>
+
+        <div class="linha-barra">
+          <span class="nome-barra">Capim Macio (Sul)</span>
+          <div class="fundo-barra">
+            <div class="preenchimento-azul" style="width: 85%;"></div>
+          </div>
+          <span class="valor-barra">R$ 6.800</span>
+        </div>
+
+        <div class="linha-barra">
+          <span class="nome-barra">Lagoa Nova (Sul)</span>
+          <div class="fundo-barra">
+            <div class="preenchimento-azul" style="width: 77.5%;"></div>
+          </div>
+          <span class="valor-barra">R$ 6.200</span>
+        </div>
+
+        <div class="linha-barra">
+          <span class="nome-barra">Pajuçara (Norte)</span>
+          <div class="fundo-barra">
+            <div class="preenchimento-laranja" style="width: 47.5%;"></div>
+          </div>
+          <span class="valor-barra">R$ 3.800</span>
+        </div>
+
+        <div class="linha-barra">
+          <span class="nome-barra">Potengi (Norte)</span>
+          <div class="fundo-barra">
+            <div class="preenchimento-laranja" style="width: 38.75%;"></div>
+          </div>
+          <span class="valor-barra">R$ 3.100</span>
+        </div>
+
+        <div class="linha-barra">
+          <span class="nome-barra">N. Sra. Apresentação</span>
+          <div class="fundo-barra">
+            <div class="preenchimento-laranja" style="width: 31.25%;"></div>
+          </div>
+          <span class="valor-barra">R$ 2.500</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="area-inferior">
+      <div class="coluna-timeline">
+        <h2 class="titulo-secao">Linha do tempo da expansão imobiliária</h2>
+        <div class="timeline">
+          <div class="item-timeline">
+            <span class="bolinha"></span>
+            <h4>Anos 1980 – Via Costeira</h4>
+            <p>Abertura da Via Costeira consolida o eixo hoteleiro e redireciona o capital imobiliário para o litoral sul da capital.</p>
+          </div>
+          <div class="item-timeline">
+            <span class="bolinha"></span>
+            <h4>Anos 2000 – Verticalização de Ponta Negra e Capim Macio</h4>
+            <p>Substituição de antigas residências por torres verticais e condomínios de médio e alto padrão, elevando o custo de moradia na Zona Sul.</p>
+          </div>
+          <div class="item-timeline">
+            <span class="bolinha"></span>
+            <h4>Pós-2007 – Vetor de Expansão Redinha e Pajuçara</h4>
+            <p>Abertura da Ponte Newton Navarro impulsiona loteamentos e condomínios horizontais fechados na margem norte do Potengi.</p>
+          </div>
+          <div class="item-timeline">
+            <span class="bolinha"></span>
+            <h4>2022–2026 – Flexibilização de Gabaritos e Adensamento</h4>
+            <p>Novo Plano Diretor libera maior potencial construtivo nos eixos e avenidas estruturais, intensificando a valorização fundiária.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="coluna-lateral">
+        <div class="box-aviso">
+          <strong>Gentrificação e periferização metropolitana:</strong><br>
+          A combinação entre investimentos públicos seletivos e especulação imobiliária eleva o preço da terra nos bairros centrais e da Zona Sul, expulsando famílias de menor renda para áreas periféricas da Zona Norte e para municípios vizinhos como Parnamirim, Extremoz e São Gonçalo do Amarante.
+        </div>
+        <p class="fontes">
+          <strong>Fontes:</strong> IBGE – Censo 2022 na RM Natal • Observatório das Metrópoles – Núcleo Natal • Brasil de Fato – Censo 2022 na RM Natal • CRECI – RN / Mercado Imobiliário
+        </p>
+      </div>
+    </section>
+
+    <a href="index.html" class="btn-voltar">← Início</a>
+
+  </main>
+
+</body>
+</html>
