@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore os bairros de Natal e suas diferentes realidades socioespaciais.">
+  <title>Mapa de Natal | Observatório da Desigualdade Socioespacial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --font-sans: "Inter", sans-serif;
+      --font-manrope: "Manrope", sans-serif;
+      --color-fundo: #e1ecfa;
+      --color-tinta: #102149;
+      --color-botao: #6282bc;
+      --color-secundario: #465a75;
+      --color-icone: #3f5e88;
+      --color-detalhe: #a4bcdf;
+      --color-borda: #d4e0ee;
+      --color-divisor: #dce5f1;
+      --color-campo: #f5f8fd;
+      --color-etiqueta: #f0f5fc;
+      --color-terra: #e8ede5;
+    }
+    .titulo-secao { @apply font-manrope text-[20px]/[24px] font-semibold; }
+    .titulo-bloco { @apply font-manrope text-[17px]/[22px] font-semibold; }
+    .corpo-perfil { @apply mt-0.5 max-w-[370px] text-[15px]/[23px] text-secundario; }
+    .controle { @apply relative grid size-10 place-items-center text-tinta transition-colors; }
+    .controle:hover:not(:disabled), .acao-campo:hover { @apply bg-etiqueta; }
+    .controle:active:not(:disabled), .acao-campo:active { @apply bg-fundo; }
+    .acao-campo { @apply relative grid h-9 w-[35px] shrink-0 place-items-center rounded-md transition-colors; }
+    .opcao[aria-selected="true"] { @apply bg-fundo font-semibold; }
+    .opcao.ativa, .opcao:hover { @apply bg-etiqueta; }
+  </style>
+  <link rel="stylesheet" href="./css/style.css">
+  <script defer src="./js/mapa.js"></script>
+</head>
+<body class="bg-fundo text-tinta">
+  <svg xmlns="http://www.w3.org/2000/svg" class="hidden" aria-hidden="true">
+    <symbol id="icone-busca" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></symbol>
+    <symbol id="icone-limpar" viewBox="0 0 24 24"><path d="m8 8 8 8m0-8-8 8"/></symbol>
+    <symbol id="icone-expandir" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="icone-mais" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></symbol>
+    <symbol id="icone-menos" viewBox="0 0 24 24"><path d="M3 12h18"/></symbol>
+    <symbol id="icone-centralizar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.4" fill="currentColor" stroke="none"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></symbol>
+  </svg>
+
+  <header class="bg-tinta text-white">
+    <div class="limite flex min-h-16 items-center justify-between gap-6">
+      <a href="../introdução/index.html" class="flex shrink-0 items-center gap-2 font-manrope text-[13px]/[17px] font-bold text-white no-underline">
+        <img src="./assets/marca.svg" width="46" height="34" alt="">
+        <span>Observatório da Desigualdade<br>Socioespacial de Natal</span>
+      </a>
+      <nav class="menu hidden items-center text-[12px] font-medium xl:flex" aria-label="Seções do observatório">
+        <a href="../introdução/index.html">Início</a>
+        <a href="../historico/historico.html">Histórico e Desigualdade</a>
+        <a href="../politica_mercado/politica.html">Políticas Urbanas</a>
+        <a href="../politica_mercado/mercado.html">Mercado Imobiliário</a>
+        <a href="../direito_a_cidade/direito-a-cidade.html">Direito à Cidade</a>
+        <a href="../simulador/simulador.html">Simulador</a>
+        <span class="menu-atual flex items-center gap-1.5">Mais <svg class="icone size-3.5" aria-hidden="true"><use href="#icone-expandir"/></svg></span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="limite pt-6 pb-11" id="aplicacao">
+    <nav aria-label="Caminho de navegação" class="flex items-center gap-2 text-[13px]/[19px] text-secundario">
+      <a href="../introdução/index.html" class="hover:underline">Início</a><span class="text-[#607b9e]" aria-hidden="true">/</span>
+      <span class="font-semibold text-tinta" aria-current="page">Mapa de Natal</span>
+    </nav>
+    <h1 class="mt-2 font-manrope text-[32px]/[40px] font-extrabold sm:text-[40px]/[48px]">Mapa de Natal</h1>
+    <p class="text-[15px]/[23px] text-secundario">Explore os bairros e conheça as diferentes realidades socioespaciais da cidade.</p>
+
+    <div class="explorador mt-5 grid gap-6 rounded-[18px] border border-borda bg-white">
+      <section aria-labelledby="titulo-mapa" class="min-w-0">
+        <h2 id="titulo-mapa" class="titulo-secao">Explore o território</h2>
+        <p class="text-[13px]/[19px] text-secundario">Clique no mapa para conhecer um bairro.</p>
+        <div class="canvas relative mt-3 overflow-hidden rounded-xl bg-terra" id="canvas-mapa">
+          <div class="malha absolute inset-0" id="malha-mapa"></div>
+          <div class="controles absolute flex flex-col gap-2.5" role="group" aria-label="Controles do mapa">
+            <div class="zoom overflow-hidden rounded-[9px] border border-borda bg-white">
+              <button class="controle" id="btn-zoom-mais" type="button" aria-label="Aumentar zoom"><svg class="icone size-6" aria-hidden="true"><use href="#icone-mais"/></svg></button>
+              <button class="controle" id="btn-zoom-menos" type="button" aria-label="Diminuir zoom" disabled><svg class="icone size-6" aria-hidden="true"><use href="#icone-menos"/></svg></button>
+            </div>
+            <button class="controle controle-restaurar rounded-[9px] border border-borda bg-white" id="btn-restaurar" type="button" aria-label="Restaurar enquadramento" disabled><svg class="icone size-6" aria-hidden="true"><use href="#icone-centralizar"/></svg></button>
+          </div>
+          <div class="bussola absolute grid size-11 place-content-center justify-items-center rounded-full bg-white" aria-hidden="true">
+            <span class="text-[10px]/3 font-semibold">N</span>
+            <svg width="16" height="17" viewBox="0 0 16 17" fill="currentColor"><path d="M8 0 0 17l8-4 8 4Z"/></svg>
+          </div>
+          <div id="marcador-mapa" class="marcador absolute pointer-events-none hidden" aria-hidden="true">
+            <i></i><span id="marcador-nome"></span>
+          </div>
+          <div id="tooltip-mapa" class="tooltip-mapa absolute pointer-events-none hidden rounded-md border border-detalhe bg-white px-2 py-1 text-xs font-semibold" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <div class="divisoria bg-divisor" aria-hidden="true"></div>
+
+      <section class="coluna-perfil flex min-w-0 flex-col" aria-labelledby="rotulo-bairro">
+        <div class="relative z-10 shrink-0" id="buscador-bairro">
+          <h2 class="titulo-secao"><label for="busca-bairro" id="rotulo-bairro">Escolha um bairro</label></h2>
+          <div class="campo mt-2 flex h-[46px] items-center gap-2 rounded-[9px] border border-detalhe bg-campo pl-2.5 pr-1">
+            <svg class="icone size-5 shrink-0 text-icone" aria-hidden="true"><use href="#icone-busca"/></svg>
+            <input id="busca-bairro" class="min-w-0 flex-1 self-stretch bg-transparent text-[15px] font-semibold outline-none placeholder:font-normal placeholder:text-secundario"
+              type="text" role="combobox" aria-autocomplete="list" aria-haspopup="listbox" aria-controls="opcoes-bairro"
+              aria-expanded="false" placeholder="Escolha um bairro" autocomplete="off" spellcheck="false">
+            <button id="btn-limpar-busca" class="acao-campo hidden text-secundario" type="button" aria-label="Limpar seleção">
+              <svg class="icone size-5" aria-hidden="true"><use href="#icone-limpar"/></svg>
+            </button>
+            <button id="btn-toggle-lista" class="acao-campo seta-campo text-icone" type="button" aria-label="Abrir lista de bairros" aria-expanded="false" aria-controls="opcoes-bairro">
+              <svg id="icone-seta-lista" class="icone size-5" aria-hidden="true"><use href="#icone-expandir"/></svg>
+            </button>
+          </div>
+          <div id="dropdown-bairros" class="hidden absolute inset-x-0 top-full mt-1.5 overflow-hidden rounded-[9px] border border-detalhe bg-white shadow-md">
+            <p id="msg-sem-bairro" class="hidden px-3 py-3 text-[13px] text-secundario" role="status">Nenhum bairro encontrado.</p>
+            <ul id="opcoes-bairro" class="max-h-60 overflow-auto p-1.5" role="listbox" aria-label="Bairros de Natal"></ul>
+          </div>
+        </div>
+
+        <div class="perfil min-h-0 grow overflow-auto" id="painel-perfil">
+          <p id="perfil-vazio" class="pt-6 text-[15px]/[23px] text-secundario">Selecione um bairro no mapa ou na lista.</p>
+          <article id="perfil-conteudo" class="perfil-conteudo hidden pt-6"></article>
+        </div>
+        <p id="status-acessibilidade" class="sr-only" role="status">Nenhum bairro selecionado.</p>
+      </section>
+    </div>
+  </main>
+  <noscript><p class="limite py-6">Ative o JavaScript para explorar o mapa de Natal.</p></noscript>
+</body>
+</html>

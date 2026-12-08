@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Natal em Foco</title>
+<link rel="preconnect" href="https://googleapis.com">
+<link href="https://googleapis.com" rel="stylesheet">
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header id="header">
+  <a href="#inicio" class="logo">
+    <svg viewBox="0 0 52 44" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 40h44"/>
+      <path d="M8 40V18l8-6v28"/>
+      <path d="M16 40V8"/><path d="M16 8l6 6"/>
+      <path d="M22 40V20h8v20"/>
+      <path d="M30 40V14h8v26"/>
+      <path d="M38 40V24h6v16"/>
+      <path d="M4 32c10-6 34-6 44 0"/>
+    </svg>
+    <span>Natal em Foco</span>
+  </a>
+
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+
+  <nav id="nav">
+    <ul>
+      <li><a href="#inicio" class="active">Início</a></li>
+      <li><a href="../historico/historico.html" data-msg="Histórico e Desigualdade">Histórico e Desigualdade</a></li>
+      <li><a href="../politica_mercado/politica.html" data-msg="Políticas Urbanas">Políticas Urbanas</a></li>
+      <li><a href="../politica_mercado/mercado.html" data-msg="Mercado Imobiliário">Mercado Imobiliário</a></li>
+      <li><a href="../direito_a_cidade/direito-a-cidade.html" data-msg="Direito à Cidade">Direito à Cidade</a></li>
+      <li class="drop" id="drop">
+        <button class="drop-btn" id="dropBtn" aria-expanded="false">Mais
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <ul class="drop-menu">
+          <li><a href="../mapa-de-natal/mapa.html" data-msg="Mapa de Natal">Mapa de Natal</a></li>
+          <li><a href="../proposta_intervencao/propostas-intervencao.html" data-msg="Propostas">Propostas</a></li>
+          <li><a href="../participacao_social/participacao.html" data-msg="Participação Social">Participação Social</a></li>
+        </ul>
+      </li>
+      <li><a href="../simulador/simulador.html" class="nav-cta">Simulador</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="inicio">
+  <div class="hero-foto" aria-hidden="true"></div>
+  <div class="hero-content">
+    <h1>Natal em Foco</h1>
+    <p>Conheça, entenda e reflita sobre as diferenças que existem na nossa cidade.</p>
+    <a href="#atalhos" class="btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+      Explorar o site
+    </a>
+  </div>
+</section>
+
+<!-- ===== ATALHOS ===== -->
+<section class="atalhos" id="atalhos">
+  <h2>Explore os temas</h2>
+  <div class="cards">
+
+    <div class="card" tabindex="0" role="link" data-msg="Histórico e Desigualdade">
+      <div class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5c3-1.5 6-1.5 10 1 4-2.5 7-2.5 10-1v14c-3-1.5-6-1.5-10 1-4-2.5-7-2.5-10-1Z"/><path d="M12 6v14"/><path d="M15 15v-2M17.5 15v-4"/></svg>
+      </div>
+      <span>Contexto Histórico e Desigualdade Socioespacial</span>
+    </div>
+
+    <div class="card" tabindex="0" role="link" data-msg="Políticas Urbanas">
+      <div class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M4 10h16"/><path d="M12 3l8 5H4Z"/><path d="M6 10v8M10 10v8M14 10v8M18 10v8"/><path d="M4 18h16"/></svg>
+      </div>
+      <span>Políticas Urbanas</span>
+    </div>
+
+    <div class="card" tabindex="0" role="link" data-msg="Mercado Imobiliário">
+      <div class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M14 11.5c-.4-.7-1.1-1-2-1-1.1 0-2 .6-2 1.5s.9 1.2 2 1.5 2 .6 2 1.5-.9 1.5-2 1.5c-.9 0-1.6-.3-2-1M12 9.5v1M12 16.5v1"/></svg>
+      </div>
+      <span>Mercado Imobiliário</span>
+    </div>
+
+    <div class="card" tabindex="0" role="link" data-msg="Direito à Cidade">
+      <div class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 21h10"/><path d="M5 7h14"/><path d="M5 7l-3 7a3 3 0 0 0 6 0Z"/><path d="M19 7l-3 7a3 3 0 0 0 6 0Z"/></svg>
+      </div>
+      <span>Direito à Cidade</span>
+    </div>
+
+    
+    <div class="card" tabindex="0" role="link" data-msg="Mapa de Natal">
+      <div class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+      </div>
+      <span>Mapa de Natal</span>
+    </div>
+
+    <div class="card" tabindex="0" role="link" data-msg="Propostas">
+      <div class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1V18h6v-1.2c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2Z"/></svg>
+      </div>
+      <span>Propostas</span>
+    </div>
+
+    <div class="card" tabindex="0" role="link" data-msg="Participação Social">
+      <div class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3.2"/><path d="M2.5 20c0-3.6 2.9-6.5 6.5-6.5s6.5 2.9 6.5 6.5"/><circle cx="17" cy="8" r="2.5"/><path d="M16 13.6c3 .2 5.5 2.7 5.5 5.9"/></svg>
+      </div>
+      <span>Participação Social</span>
+    </div>
+
+    <a class="card card-sim" href="../simulador/simulador.html">
+      <div class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v18M12 3v18M19 3v18"/><circle cx="5" cy="15" r="2.2" fill="#fff"/><circle cx="12" cy="8" r="2.2" fill="#fff"/><circle cx="19" cy="13" r="2.2" fill="#fff"/></svg>
+      </div>
+      <span>Simulador de Investimentos</span>
+    </a>
+
+  </div>
+
+  <!-- skyline com ponte -->
+  <svg class="skyline" viewBox="0 0 1200 170" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 110 Q300 60 600 95 T1200 70 V170 H0Z" fill="#9dbde8"/>
+    <path d="M0 130 Q350 95 700 120 T1200 105 V170 H0Z" fill="#5c86c9"/>
+    <g fill="#0b1f4d">
+      <rect x="150" y="105" width="30" height="65"/><rect x="185" y="90" width="22" height="80"/>
+      <rect x="212" y="115" width="28" height="55"/><rect x="245" y="75" width="24" height="95"/>
+      <rect x="275" y="100" width="34" height="70"/><rect x="315" y="85" width="20" height="85"/>
+      <rect x="340" y="110" width="40" height="60"/><rect x="385" y="95" width="26" height="75"/>
+      <rect x="416" y="120" width="40" height="50"/>
+      <rect x="0" y="150" width="1200" height="20"/>
+    </g>
+    <g stroke="#0b1f4d" fill="none">
+      <path d="M440 140 L1100 125" stroke-width="6"/>
+      <path d="M690 134 V55" stroke-width="7"/><path d="M700 134 V55" stroke-width="7"/>
+      <g stroke-width="1.6">
+        <path d="M695 58 L540 137"/><path d="M695 70 L590 136"/><path d="M695 84 L640 135"/>
+        <path d="M695 58 L850 131"/><path d="M695 70 L800 132"/><path d="M695 84 L750 133"/>
+      </g>
+      <g stroke-width="4"><path d="M520 138 V170"/><path d="M880 130 V170"/><path d="M1020 127 V170"/></g>
+    </g>
+  </svg>
+</section>
+
+<footer>© <span id="ano"></span> Natal em Foco</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="index.js"></script>
+</body>
+</html>
