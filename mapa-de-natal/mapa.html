@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore os bairros de Natal e suas diferentes realidades socioespaciais.">
+  <title>Mapa de Natal | Observatório da Desigualdade Socioespacial</title>
+  <script type="module" src="./js/mapa.js"></script>
+</head>
+<body class="bg-fundo text-tinta">
+  <svg xmlns="http://www.w3.org/2000/svg" class="hidden" aria-hidden="true">
+    <symbol id="icone-busca" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></symbol>
+    <symbol id="icone-limpar" viewBox="0 0 24 24"><path d="m8 8 8 8m0-8-8 8"/></symbol>
+    <symbol id="icone-expandir" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="icone-mais" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></symbol>
+    <symbol id="icone-menos" viewBox="0 0 24 24"><path d="M3 12h18"/></symbol>
+    <symbol id="icone-centralizar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.4" fill="currentColor" stroke="none"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></symbol>
+  </svg>
+
+  <header class="bg-tinta text-white">
+    <div class="limite flex min-h-16 items-center justify-between gap-6">
+      <div class="flex shrink-0 items-center gap-2 font-manrope text-[13px]/[17px] font-bold">
+        <img src="./assets/marca.svg" width="46" height="34" alt="">
+        <span>Observatório da Desigualdade<br>Socioespacial de Natal</span>
+      </div>
+      <nav class="menu hidden items-center text-[12px] font-medium xl:flex" aria-label="Seções do observatório">
+        <span>Início</span>
+        <span>Histórico e Desigualdade</span>
+        <span>Políticas Urbanas</span>
+        <span>Mercado Imobiliário</span>
+        <span>Direito à Cidade</span>
+        <span>Estudos de Caso</span>
+        <span class="menu-atual flex items-center gap-1.5">Mais <svg class="icone size-3.5" aria-hidden="true"><use href="#icone-expandir"/></svg></span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="limite pt-6 pb-11" id="aplicacao" v-cloak>
+    <nav aria-label="Caminho de navegação" class="flex items-center gap-2 text-[13px]/[19px] text-secundario">
+      <span>Início</span><span class="text-[#607b9e]" aria-hidden="true">/</span>
+      <span class="font-semibold text-tinta" aria-current="page">Mapa de Natal</span>
+    </nav>
+    <h1 class="mt-2 font-manrope text-[32px]/[40px] font-extrabold sm:text-[40px]/[48px]">Mapa de Natal</h1>
+    <p class="text-[15px]/[23px] text-secundario">Explore os bairros e conheça as diferentes realidades socioespaciais da cidade.</p>
+
+    <div class="explorador mt-5 grid gap-6 rounded-[18px] border border-borda bg-white">
+      <section aria-labelledby="titulo-mapa" class="min-w-0">
+        <h2 id="titulo-mapa" class="titulo-secao">Explore o território</h2>
+        <p class="text-[13px]/[19px] text-secundario">Clique no mapa para conhecer um bairro.</p>
+        <div class="canvas relative mt-3 overflow-hidden rounded-xl bg-terra" ref="canvas" :class="{ ampliado, arrastando }">
+          <div class="malha absolute inset-0" ref="mapa" v-html="malhaSvg"
+            @click="clicarNoMapa" @keydown="teclaNoMapa" @pointerover="mostrarTooltip"
+            @pointermove="moverPonteiro" @pointerleave="tooltip = null" @pointerdown="iniciarArraste"
+            @pointerup="terminarArraste" @pointercancel="terminarArraste" @lostpointercapture="terminarArraste"></div>
+          <div class="controles absolute flex flex-col gap-2.5" role="group" aria-label="Controles do mapa">
+            <div class="zoom overflow-hidden rounded-[9px] border border-borda bg-white">
+              <button class="controle" type="button" aria-label="Aumentar zoom" :disabled="zoomMaximo" @click="alterarZoom(1)"><svg class="icone size-6" aria-hidden="true"><use href="#icone-mais"/></svg></button>
+              <button class="controle" type="button" aria-label="Diminuir zoom" :disabled="!ampliado" @click="alterarZoom(-1)"><svg class="icone size-6" aria-hidden="true"><use href="#icone-menos"/></svg></button>
+            </div>
+            <button class="controle controle-restaurar rounded-[9px] border border-borda bg-white" type="button" aria-label="Restaurar enquadramento" :disabled="!ampliado" @click="restaurarEnquadramento"><svg class="icone size-6" aria-hidden="true"><use href="#icone-centralizar"/></svg></button>
+          </div>
+          <div class="bussola absolute grid size-11 place-content-center justify-items-center rounded-full bg-white" aria-hidden="true">
+            <span class="text-[10px]/3 font-semibold">N</span>
+            <svg width="16" height="17" viewBox="0 0 16 17" fill="currentColor"><path d="M8 0 0 17l8-4 8 4Z"/></svg>
+          </div>
+          <div v-if="marcador" class="marcador absolute pointer-events-none" :class="{ esquerda: marcador.esquerda, acima: marcador.acima }" :style="marcador.estilo" aria-hidden="true">
+            <i></i><span>{{ bairroSelecionado.nome }}</span>
+          </div>
+          <div v-if="tooltip" class="tooltip-mapa absolute pointer-events-none rounded-md border border-detalhe bg-white px-2 py-1 text-xs font-semibold" :style="tooltip.estilo" aria-hidden="true">{{ tooltip.nome }}</div>
+        </div>
+      </section>
+
+      <div class="divisoria bg-divisor" aria-hidden="true"></div>
+
+      <section class="coluna-perfil flex min-w-0 flex-col" aria-labelledby="rotulo-bairro">
+        <div class="relative z-10 shrink-0" ref="buscador" @focusout="verificarSaidaDeFoco">
+          <h2 class="titulo-secao"><label for="busca-bairro" id="rotulo-bairro">Escolha um bairro</label></h2>
+          <div class="campo mt-2 flex h-[46px] items-center gap-2 rounded-[9px] border border-detalhe bg-campo pl-2.5 pr-1">
+            <svg class="icone size-5 shrink-0 text-icone" aria-hidden="true"><use href="#icone-busca"/></svg>
+            <input id="busca-bairro" ref="busca" class="min-w-0 flex-1 self-stretch bg-transparent text-[15px] font-semibold outline-none placeholder:font-normal placeholder:text-secundario"
+              type="text" role="combobox" aria-autocomplete="list" aria-haspopup="listbox" aria-controls="opcoes-bairro"
+              :aria-expanded="listaAberta" :aria-activedescendant="opcaoAtiva ? 'opcao-' + opcaoAtiva.id : undefined"
+              placeholder="Escolha um bairro" autocomplete="off" spellcheck="false" :value="busca"
+              @input="digitarBusca" @click="abrirLista" @keydown="teclaDaBusca">
+            <button v-if="bairroSelecionado || busca" class="acao-campo text-secundario" type="button" :aria-label="bairroSelecionado ? 'Limpar seleção' : 'Limpar busca'" @click="limparSelecao">
+              <svg class="icone size-5" aria-hidden="true"><use href="#icone-limpar"/></svg>
+            </button>
+            <button class="acao-campo seta-campo text-icone" type="button" :aria-label="listaAberta ? 'Fechar lista de bairros' : 'Abrir lista de bairros'" :aria-expanded="listaAberta" aria-controls="opcoes-bairro" @click="alternarLista">
+              <svg class="icone size-5" :class="{ 'rotate-180': listaAberta }" aria-hidden="true"><use href="#icone-expandir"/></svg>
+            </button>
+          </div>
+          <transition name="lista">
+            <div v-show="listaAberta" class="absolute inset-x-0 top-full mt-1.5 overflow-hidden rounded-[9px] border border-detalhe bg-white shadow-md">
+              <p v-if="!opcoes.length" class="px-3 py-3 text-[13px] text-secundario" role="status">Nenhum bairro encontrado.</p>
+              <ul id="opcoes-bairro" class="max-h-60 overflow-auto p-1.5" :class="{hidden: !opcoes.length}" role="listbox" aria-label="Bairros de Natal">
+                <li v-for="(opcao, indice) in opcoes" :key="opcao.id" :id="'opcao-' + opcao.id" role="option"
+                  :aria-selected="opcao.id === bairroSelecionadoId"
+                  class="opcao flex cursor-pointer items-center justify-between gap-2 rounded-md px-2.5 py-2 text-[13px]"
+                  :class="{ ativa: indice === indiceAtivo }" @mousedown.prevent @click="selecionarOpcao(opcao.id)">
+                  <span>{{ opcao.nome }}</span><span class="text-xs text-secundario">{{ opcao.zona }}</span>
+                </li>
+              </ul>
+            </div>
+          </transition>
+        </div>
+
+        <div class="perfil min-h-0 grow overflow-auto" ref="perfil">
+          <article v-if="bairroSelecionado" :key="bairroSelecionado.id" class="perfil-conteudo pt-6" :class="{ 'perfil-ponta-negra': bairroSelecionado.id === 'Ponta_Negra' }">
+            <header class="border-b border-divisor pb-[15px]">
+              <div class="flex items-start justify-between gap-2.5">
+                <h3 class="min-w-0 font-manrope text-[28px]/[35px] font-extrabold sm:text-[32px]/[40px]">{{ bairroSelecionado.nome }}</h3>
+                <span class="mt-1 inline-flex min-h-7 min-w-[86px] shrink-0 items-center justify-center rounded-full bg-fundo px-4 text-[12px]/4 font-semibold text-icone">{{ bairroSelecionado.zona }}</span>
+              </div>
+              <p class="text-[13px]/[19px] text-secundario">Natal, Rio Grande do Norte</p>
+            </header>
+            <div class="border-b border-divisor pt-3.5 pb-3">
+              <section class="mb-[19px]">
+                <h4 class="titulo-bloco">Sobre o bairro</h4>
+                <p class="corpo-perfil">{{ bairroSelecionado.sobre }}</p>
+              </section>
+              <section>
+                <h4 class="titulo-bloco">Perfil socioespacial</h4>
+                <p class="corpo-perfil">{{ bairroSelecionado.perfilSocioespacial }}</p>
+              </section>
+            </div>
+            <section class="pt-3">
+              <h4 class="titulo-bloco">Características do bairro</h4>
+              <ul class="etiquetas mt-2 flex flex-wrap items-start gap-2">
+                <li v-for="caracteristica in bairroSelecionado.caracteristicas" :key="caracteristica"
+                  class="max-w-full rounded-md bg-etiqueta px-3 py-1.5 text-[12px]/4 font-medium text-icone">{{ caracteristica }}</li>
+              </ul>
+            </section>
+            <section class="mt-[22px]">
+              <h4 class="titulo-bloco">Principais desafios</h4>
+              <ul class="grade-desafios text-[14px]/[24px] text-secundario">
+                <li v-for="desafio in bairroSelecionado.desafios" :key="desafio">{{ desafio }}</li>
+              </ul>
+            </section>
+          </article>
+          <p v-else key="vazio" class="pt-6 text-[15px]/[23px] text-secundario">Selecione um bairro no mapa ou na lista.</p>
+        </div>
+        <p class="sr-only" role="status">{{ bairroSelecionado ? bairroSelecionado.nome + ' selecionado. Perfil atualizado.' : 'Nenhum bairro selecionado.' }}</p>
+      </section>
+    </div>
+  </main>
+  <noscript><p class="limite py-6">Ative o JavaScript para explorar o mapa de Natal.</p></noscript>
+</body>
+</html>
