@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Natal em Foco — informação e reflexão sobre o direito à cidade e as desigualdades socioespaciais em Natal.">
+  <title>Direito à Cidade | Natal em Foco</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="direito-cidade.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo" aria-label="Natal em Foco — início">
+      <svg viewBox="0 0 52 44" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 40h44M8 40V18l8-6v28M16 40V8l6 6M22 40V20h8v20M30 40V14h8v26M38 40V24h6v16M4 32c10-6 34-6 44 0"/>
+      </svg>
+      <span>Natal em Foco</span>
+    </a>
+    <button type="button" class="mb" aria-label="Abrir menu" aria-expanded="false" aria-controls="n">☰</button>
+    <nav id="n" aria-label="Navegação principal">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="historico.html">Histórico e Desigualdade</a></li>
+        <li><a href="politicas.html">Políticas Urbanas</a></li>
+        <li><a href="mercado.html">Mercado Imobiliário</a></li>
+        <li><a href="direito-a-cidade.html" class="on" aria-current="page">Direito à Cidade</a></li>
+        <li><a href="mapa.html">Mapa de Natal</a></li>
+        <li><a href="propostas-intervencao.html">Propostas</a></li>
+        <li><a href="participacao.html">Participação Social</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Direito à Cidade</h1>
+      <p>Uma cidade justa deve oferecer a todas as pessoas condições de morar, circular, conviver e aproveitar os espaços urbanos com dignidade.</p>
+    </div>
+  </section>
+
+  <main>
+    <h2>O que significa ter direito à cidade?</h2>
+    <p>O direito à cidade está relacionado à possibilidade de participar da vida urbana e ter acesso aos benefícios que a cidade oferece. Isso inclui moradia adequada, transporte, saneamento, espaços públicos, cultura, lazer e serviços.</p>
+
+    <div class="grid">
+      <article class="cd">
+        <h3>Moradia digna</h3>
+        <p>Ter uma moradia segura vai além de possuir uma casa. Também envolve acesso à água, energia, saneamento, coleta de lixo e ruas com infraestrutura adequada.</p>
+      </article>
+      <article class="cd">
+        <h3>Mobilidade e circulação</h3>
+        <p>As pessoas precisam conseguir chegar ao trabalho, à escola, aos serviços de saúde e aos espaços de lazer. Transporte e calçadas acessíveis fazem parte desse direito.</p>
+      </article>
+      <article class="cd">
+        <h3>Espaços públicos</h3>
+        <p>Praças, parques, praias, áreas esportivas e espaços culturais devem ser acessíveis e acolhedores para moradores de diferentes bairros e realidades.</p>
+      </article>
+      <article class="cd">
+        <h3>Participação nas decisões</h3>
+        <p>A população deve ter oportunidades de acompanhar e participar das decisões sobre obras, serviços e prioridades para os bairros onde vive.</p>
+      </article>
+    </div>
+
+    <h2>A realidade de Natal e a localização</h2>
+    <p>Em uma mesma cidade, os bairros podem apresentar diferenças na oferta de transporte, saneamento, pavimentação, equipamentos públicos e opções de lazer. Quando esses recursos ficam concentrados em determinadas áreas, moradores de outras regiões podem enfrentar mais dificuldades no dia a dia.</p>
+    <p>Por isso, discutir o direito à cidade também significa observar como os serviços e investimentos urbanos estão distribuídos pelo território de Natal.</p>
+
+    <figure class="media-box">
+      <img
+        src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1200&q=85"
+        alt="Vista de construções e espaços urbanos"
+        loading="lazy">
+      <figcaption>A distribuição de infraestrutura e serviços urbanos impacta diretamente o cotidiano nos bairros.</figcaption>
+    </figure>
+
+    <div class="note">
+      <b>Uma cidade para todas as pessoas:</b> garantir o direito à cidade exige planejamento, investimentos bem distribuídos e participação da população. O lugar onde uma pessoa mora não deveria limitar seu acesso a serviços, oportunidades e espaços de convivência.
+    </div>
+
+    <div class="nx">
+      <a href="mercado.html">← Mercado Imobiliário</a>
+      <a href="propostas-intervencao.html">Propostas de Intervenção →</a>
+    </div>
+  </main>
+
+  <footer>© <span id="a"></span> Natal em Foco</footer>
+
+  <script>
+    const anoEl = document.getElementById("a");
+    if (anoEl) anoEl.textContent = new Date().getFullYear();
+
+    const menuBtn = document.querySelector(".mb");
+    const navEl = document.getElementById("n");
+    if (menuBtn && navEl) {
+      menuBtn.addEventListener("click", () => {
+        const aberto = navEl.classList.toggle("open");
+        menuBtn.setAttribute("aria-expanded", String(aberto));
+      });
+      navEl.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navEl.classList.remove("open");
+          menuBtn.setAttribute("aria-expanded", "false");
+        });
+      });
+    }
+  </script>
+</body>
+</html>
