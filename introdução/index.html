@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Natal em Foco</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://googleapis.com">
+<link href="https://googleapis.com" rel="stylesheet">
 <link rel="stylesheet" href="index.css">
 </head>
 <body>
@@ -30,22 +30,21 @@
   <nav id="nav">
     <ul>
       <li><a href="#inicio" class="active">Início</a></li>
-      <li><a href="historico.html" data-msg="Histórico e Desigualdade">Histórico e Desigualdade</a></li>
-      <li><a href="politicas.html" data-msg="Políticas Urbanas">Políticas Urbanas</a></li>
-      <li><a href="mercado.html" data-msg="Mercado Imobiliário">Mercado Imobiliário</a></li>
-      <li><a href="direito.html" data-msg="Direito à Cidade">Direito à Cidade</a></li>
+      <li><a href="../historico/historico.html" data-msg="Histórico e Desigualdade">Histórico e Desigualdade</a></li>
+      <li><a href="../politica_mercado/politica.html" data-msg="Políticas Urbanas">Políticas Urbanas</a></li>
+      <li><a href="../politica_mercado/mercado.html" data-msg="Mercado Imobiliário">Mercado Imobiliário</a></li>
+      <li><a href="../direito_a_cidade/direito-a-cidade.html" data-msg="Direito à Cidade">Direito à Cidade</a></li>
       <li class="drop" id="drop">
         <button class="drop-btn" id="dropBtn" aria-expanded="false">Mais
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
         </button>
         <ul class="drop-menu">
-          <li><a href="estudos.html" data-msg="Estudos de Caso">Estudos de Caso</a></li>
-          <li><a href="mapa.html" data-msg="Mapa de Natal">Mapa de Natal</a></li>
-          <li><a href="propostas.html" data-msg="Propostas">Propostas</a></li>
-          <li><a href="participacao.html" data-msg="Participação Social">Participação Social</a></li>
+          <li><a href="../mapa-de-natal/mapa.html" data-msg="Mapa de Natal">Mapa de Natal</a></li>
+          <li><a href="../proposta_intervencao/propostas-intervencao.html" data-msg="Propostas">Propostas</a></li>
+          <li><a href="../participacao_social/participacao.html" data-msg="Participação Social">Participação Social</a></li>
         </ul>
       </li>
-      <li><a href="simulador.html" class="nav-cta">Simulador</a></li>
+      <li><a href="../simulador/simulador.html" class="nav-cta">Simulador</a></li>
     </ul>
   </nav>
 </header>
@@ -96,13 +95,7 @@
       <span>Direito à Cidade</span>
     </div>
 
-    <div class="card" tabindex="0" role="link" data-msg="Estudos de Caso">
-      <div class="icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5"/><path d="M14 3l5 5h-5Z"/><path d="M8 9h3M8 13h4"/><circle cx="16.5" cy="16.5" r="3"/><path d="M18.7 18.7 21 21"/></svg>
-      </div>
-      <span>Estudos de Caso</span>
-    </div>
-
+    
     <div class="card" tabindex="0" role="link" data-msg="Mapa de Natal">
       <div class="icon">
         <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="10" r="2.6"/></svg>
@@ -124,7 +117,7 @@
       <span>Participação Social</span>
     </div>
 
-    <a class="card card-sim" href="simulador.html">
+    <a class="card card-sim" href="../simulador/simulador.html">
       <div class="icon">
         <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v18M12 3v18M19 3v18"/><circle cx="5" cy="15" r="2.2" fill="#fff"/><circle cx="12" cy="8" r="2.2" fill="#fff"/><circle cx="19" cy="13" r="2.2" fill="#fff"/></svg>
       </div>
