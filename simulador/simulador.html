@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulador de Gastos Públicos | Natal em Foco</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="simulador.css">
+<link rel="stylesheet" href="gastos.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header id="header">
+  <a href="index.html" class="logo">
+    <svg viewBox="0 0 52 44" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 40h44"/><path d="M8 40V18l8-6v28"/><path d="M16 40V8"/><path d="M16 8l6 6"/>
+      <path d="M22 40V20h8v20"/><path d="M30 40V14h8v26"/><path d="M38 40V24h6v16"/><path d="M4 32c10-6 34-6 44 0"/>
+    </svg>
+    <span>Natal em Foco</span>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+  <nav id="nav">
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="historico.html">Histórico e Desigualdade</a></li>
+      <li><a href="politicas.html">Políticas Urbanas</a></li>
+      <li><a href="mercado.html">Mercado Imobiliário</a></li>
+      <li><a href="direito.html">Direito à Cidade</a></li>
+      <li><a href="estudos.html">Estudos de Caso</a></li>
+      <li><a href="mapa.html">Mapa de Natal</a></li>
+      <li><a href="propostas.html">Propostas</a></li>
+      <li><a href="participacao.html">Participação Social</a></li>
+      <li><a href="simulador.html" class="nav-cta">Simulador</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ===== BANNER ===== -->
+<section class="banner">
+  <div class="banner-foto" aria-hidden="true"></div>
+  <div class="banner-content">
+    <span class="tag">Simulador de gastos públicos</span>
+    <h1>Você decide: para onde vai o dinheiro público?</h1>
+    <p>Distribua um orçamento fictício de R$ 100 milhões entre nove investimentos e descubra quais problemas urbanos de Natal ganham prioridade nas suas escolhas.</p>
+  </div>
+</section>
+
+<main>
+  <div class="grid">
+
+    <!-- ===== CONTROLES ===== -->
+    <aside class="panel controls">
+      <h2>Distribua o orçamento</h2>
+      <p class="sub">Mova os controles para definir o percentual de cada investimento. A soma precisa fechar em 100%.</p>
+
+      <div class="budget">
+        <div class="budget-top"><span>Orçamento fictício</span><strong>R$ 100.000.000,00</strong></div>
+        <div class="budget-bar"><i id="budgetBar" style="width:0%"></i></div>
+        <div class="budget-status" id="status">Distribuído: 0% · faltam 100%</div>
+      </div>
+
+      <div class="sliders" id="sliders"></div>
+
+      <div class="quick">
+        <button type="button" id="exemplo">Carregar exemplo</button>
+        <button type="button" id="igual">Dividir igualmente</button>
+        <button type="button" id="zerar">Zerar</button>
+      </div>
+
+      <button class="btn" id="finalizar" disabled>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>
+        Finalizar distribuição
+      </button>
+      <p class="hint" id="hint">A distribuição ainda não está válida.</p>
+    </aside>
+
+    <!-- ===== COLUNA DIREITA ===== -->
+    <section class="results">
+
+      <!-- Resultado -->
+      <div class="panel" id="resultado">
+        <h2>Resultado da simulação</h2>
+        <div class="vazio" id="vazio">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12A9 9 0 1 1 12 3v9Z"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15Z"/></svg>
+          <p>Ajuste os controles até somar exatamente 100% e clique em <b>Finalizar distribuição</b> para ver o resultado.</p>
+        </div>
+
+        <div id="resBox" hidden>
+          <div class="kpis">
+            <div class="kpi"><span>Valor total distribuído</span><b id="kTotal"></b></div>
+            <div class="kpi"><span>Área de maior prioridade</span><b id="kTop"></b></div>
+          </div>
+
+          <div class="chart-wrap">
+            <div class="donut" id="donut"></div>
+            <ul class="chart-legend" id="legend"></ul>
+          </div>
+
+          <h3 class="sec">Quantia destinada a cada investimento</h3>
+          <div class="res-table" id="resTable"></div>
+
+          <h3 class="sec">Problemas urbanos que receberam mais atenção</h3>
+          <ol class="top-list" id="topList"></ol>
+
+          <div class="message" id="message"></div>
+        </div>
+      </div>
+
+      <!-- Orçamento real -->
+      <div class="panel">
+        <h2>Dados reais do orçamento de Natal — 2025</h2>
+        <p class="sub">Orçamento total previsto: <b>R$ 5.298.687.582,63</b> · Fonte: Lei Orçamentária Anual (LOA) de Natal de 2025.</p>
+        <div id="loa"></div>
+      </div>
+
+      <!-- Como funciona -->
+      <div class="panel">
+        <h2>Como funciona o simulador</h2>
+        <p class="sub">Uma ferramenta para experimentar como os recursos públicos poderiam enfrentar a segregação socioespacial em Natal.</p>
+        <ul class="info">
+          <li>O visitante recebe um orçamento fictício de <b>R$ 100.000.000,00</b> e escolhe quanto investir em cada área.</li>
+          <li>A distribuição é feita por controles deslizantes, aumentando ou diminuindo o percentual de cada investimento.</li>
+          <li>O sistema calcula os valores automaticamente com a fórmula:<br>
+            <code>Valor = (Percentual ÷ 100) × Orçamento disponível</code><br>
+            Exemplo: 30% de R$ 100 milhões = R$ 30 milhões em pavimentação.</li>
+          <li>A soma dos percentuais deve ser exatamente 100%. Se passar ou ficar abaixo, o sistema avisa que a distribuição ainda não é válida.</li>
+        </ul>
+        <h3 class="sec">Objetivo</h3>
+        <p class="txt">Promover a conscientização sobre a importância da distribuição dos recursos públicos no combate à segregação socioespacial, permitindo que os cidadãos compreendam como os investimentos em infraestrutura, educação, saúde, habitação e mobilidade podem contribuir para reduzir as desigualdades entre os bairros de Natal.</p>
+        <p class="note"><b>Observação importante:</b> os valores do orçamento municipal correspondem às previsões da LOA de 2025, não necessariamente às despesas efetivamente realizadas. A redistribuição de R$ 100 milhões é fictícia e tem finalidade exclusivamente educativa. Na administração pública real, existem despesas obrigatórias e recursos com destinação legal específica.</p>
+        <p class="note"><b>Fontes de consulta:</b> Prefeitura Municipal de Natal — Lei Orçamentária Anual de 2025 · Portal da Transparência de Natal · Câmara Municipal de Natal.</p>
+      </div>
+
+    </section>
+  </div>
+</main>
+
+<footer>© <span id="ano"></span> Natal em Foco</footer>
+<div class="toast" id="toast"></div>
+
+<script src="simulador.js"></script>
+</body>
+</html>
