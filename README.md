@@ -37,6 +37,11 @@ Para consultar mais informações sobre a divisão de tarefas, responsabilidades
 - CSS3
 - JavaScript
 
+
+## Link do Figma com as referencias visuais (janelas) do projeto:
+
+https://www.figma.com/design/Q2yUwOlkJxAbpTCtFBuveV/Projeto-final-Natal-em-foco?node-id=0-1&t=taoSwh7f4RS9GuEb-1
+
 ## Considerações finais
 
 O Natal em Foco busca contribuir para a compreensão da realidade urbana de Natal, dando visibilidade às desigualdades existentes e apresentando possibilidades de transformação. Acreditamos que conhecer a cidade e seus problemas é um passo importante para construir uma Natal mais justa e acessível para todos.
